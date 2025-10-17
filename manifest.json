@@ -8,14 +8,7 @@
     "48": "icons/icon-48.png",
     "128": "icons/icon-128.png"
   },
-  "action": {
-    "default_icon": {
-      "16": "icons/icon-16.png",
-      "48": "icons/icon-48.png",
-      "128": "icons/icon-128.png"
-    }
-  },
-  "permissions": ["activeTab", "storage", "scripting", "contextMenus", "tts"],
+  "permissions": ["storage", "contextMenus", "clipboardWrite"],
   "host_permissions": ["https://getzyla.xyz/*"],
   "web_accessible_resources": [
     {
