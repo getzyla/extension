@@ -17,7 +17,7 @@ async function getLanguageCode(languageName) {
 
 async function populateLanguageSelect(selectElement, currentLanguage) {
   const languages = await loadLanguages();
-  
+
   if (languages.length === 0) {
     return;
   }

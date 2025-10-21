@@ -11,12 +11,16 @@ async function handleContextMenuClick(info, tab) {
 
   try {
     const language = await self.zylaStorage.getLanguage();
-    const translation = await self.zylaTranslator.translateText(selectedText, language);
+    const translation = await self.zylaTranslator.translateText(
+      selectedText,
+      language
+    );
 
     chrome.runtime.sendMessage({
       action: 'showTranslation',
       translation: translation,
-      text: selectedText
+      text: selectedText,
+      position: { x: info.x, y: info.y }
     });
   } catch (error) {
     console.error('Translation error:', error);

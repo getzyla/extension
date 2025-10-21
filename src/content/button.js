@@ -20,7 +20,7 @@ function createTranslateButton(selection, onClickCallback) {
   const rect = range.getBoundingClientRect();
 
   translateButton.style.left = `${rect.left + window.scrollX}px`;
-  translateButton.style.top = `${rect.top + window.scrollY - 45}px`;
+  translateButton.style.top = `${rect.top + window.scrollY}px`;
 
   translateButton.addEventListener('click', () => {
     const text = selection.toString().trim();
@@ -30,6 +30,9 @@ function createTranslateButton(selection, onClickCallback) {
   });
 
   document.body.appendChild(translateButton);
+
+  const buttonHeight = translateButton.offsetHeight;
+  translateButton.style.top = `${rect.top + window.scrollY - buttonHeight - 5}px`;
 }
 
 function hideTranslateButton() {

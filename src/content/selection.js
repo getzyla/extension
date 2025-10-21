@@ -4,12 +4,12 @@ function initializeSelectionHandler() {
 
 function handleSelectionChange() {
   const selection = window.getSelection();
-  
+
   if (shouldShowTranslateButton(selection)) {
     const onTranslateClick = (text) => {
       window.zylaBox.showTranslation(text);
     };
-    
+
     window.zylaButton.createTranslateButton(selection, onTranslateClick);
   } else {
     window.zylaButton.hideTranslateButton();
